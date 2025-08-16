@@ -1,0 +1,32 @@
+{
+  "name": "varbridge-js",
+  "version": "0.1.0",
+  "description": "Node.js wrapper for VarSync cross-language variable sharing",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/test.js",
+    "start": "node examples/basic.js"
+  },
+  "keywords": [
+    "varsync",
+    "variable-sharing",
+    "cross-language",
+    "interprocess-communication"
+  ],
+  "author": "VarSync Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/varsync/varbridge-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/varsync/varbridge-js/issues"
+  },
+  "homepage": "https://github.com/varsync/varbridge-js#readme",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "devDependencies": {
+    "tape": "^5.0.0"
+  }
+}
